@@ -1,15 +1,6 @@
-/* ============================================================
-   НЕ_ПУПЫРКА.РУ — main.js
-   Funcionalidades:
-     1. Menú hamburguesa (burger menu) para mobile
-     2. Carousel / slider de imágenes en el Hero
-   ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  /* ----------------------------------------------------------
-     1. MENÚ HAMBURGUESA
-  ---------------------------------------------------------- */
   const burger = document.getElementById('burger');
   const nav    = document.getElementById('nav');
 
@@ -40,50 +31,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
-  /* ----------------------------------------------------------
-     2. CAROUSEL / SLIDER en el Hero
-     Rota entre las imágenes de fondo disponibles
-  ---------------------------------------------------------- */
-  const heroImg = document.querySelector('.hero__img');
-
-  if (heroImg) {
-    // Imágenes que se van a rotar
-    const slides = [
-      { src: 'background.png',  alt: 'Pop It paleta arcoíris — fondo naranja' },
-      { src: 'background2.png', alt: 'Pop It paleta arcoíris — fondo rojo' },
-    ];
-
-    let current = 0;
-    const INTERVAL_MS = 3500;
-
-    function goToSlide(index) {
-      // Fade out
-      heroImg.style.transition = 'opacity 0.45s ease';
-      heroImg.style.opacity = '0';
-
-      setTimeout(() => {
-        heroImg.src = slides[index].src;
-        heroImg.alt = slides[index].alt;
-
-        // Fade in
-        heroImg.style.opacity = '1';
-      }, 450);
-    }
-
-    // Autoplay
-    const autoplay = setInterval(() => {
-      current = (current + 1) % slides.length;
-      goToSlide(current);
-    }, INTERVAL_MS);
-
-    // Detener el autoplay si el usuario hace hover en la imagen
-    heroImg.addEventListener('mouseenter', () => clearInterval(autoplay));
-  }
-
-
-  /* ----------------------------------------------------------
-     3. SCROLL SUAVE para navegadores que no lo soporten nativamente
-  ---------------------------------------------------------- */
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', (e) => {
       const targetId = anchor.getAttribute('href');
