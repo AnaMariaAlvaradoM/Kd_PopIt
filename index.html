@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NO_PUPURKA.COM — Pop It!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header__container">
+      <a href="#" class="header__logo">POP-IT.COM</a>
+
+      <button class="header__burger" id="burger" aria-label="Abrir menú">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item"><a href="#about" class="header__nav-link">QUIÉNES SOMOS</a></li>
+          <li class="header__nav-item"><a href="#products" class="header__nav-link">DESCUENTOS</a></li>
+          <li class="header__nav-item"><a href="#footer" class="header__nav-link">CONTACTO</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">POP IT!</h1>
+        <p class="hero__subtitle">¡El mejor juguete antiestrés — una burbuja infinita de silicona!</p>
+        <a href="#products" class="btn btn--teal">COMPRAR</a>
+      </div>
+      <div >
+        <img src="background.png" alt="Pop It paleta arcoíris" class="hero__img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about__container">
+      <h2 class="about__title">¿Qué es el Pop It?</h2>
+      <p class="about__text">
+        Pop It se traduce literalmente como «reviéntalo». Es un juego infantil cuyo proceso puede
+        compararse con explotar el plástico de burbujas de embalaje. Pero a diferencia del plástico
+        de burbujas, los Pop Its pueden presionarse con sensaciones y sonidos característicos de
+        forma «infinita»: las decenas de burbujas de silicona simplemente se empujan hacia el otro lado.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products" id="products">
+    <div class="products__container">
+      <h2 class="products__title">¡Elige tu Pop It!</h2>
+      <div class="products__grid">
+
+        <article class="card">
+          <div class="card__image-wrap">
+            <img src="square.png" alt="Pop It cuadrado multicolor" class="card__img" />
+          </div>
+          <p class="card__name">Cuadrado multicolor</p>
+          <a href="#" class="btn btn--orange">COMPRAR</a>
+        </article>
+
+        <article class="card">
+          <div class="card__image-wrap">
+            <img src="amongus.png" alt="Pop It Among Us mármol" class="card__img" />
+          </div>
+          <p class="card__name">Among Us, marmolado</p>
+          <a href="#" class="btn btn--orange">COMPRAR</a>
+        </article>
+
+        <article class="card">
+          <div class="card__image-wrap">
+            <img src="round.png" alt="Pop It redondo multicolor" class="card__img" />
+          </div>
+          <p class="card__name">Redondo multicolor</p>
+          <a href="#" class="btn btn--orange">COMPRAR</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RULES ===== -->
+  <section class="rules">
+    <div class="rules__container">
+      <div class="rules__content">
+        <h2 class="rules__title">Reglas del juego</h2>
+        <p class="rules__text">
+          Los jugadores se turnan para presionar las burbujas. Es obligatorio terminar
+          la fila que comenzaste. Se pueden presionar máximo 3 burbujas a la vez
+          (deben estar contiguas; no se puede presionar varias burbujas que no estén
+          una al lado de la otra). El objetivo es hacer que tu oponente presione la
+          última burbuja. ¡Quien la presione último, pierde!
+        </p>
+      </div>
+      <div class="rules__image-wrap">
+        <img src="photo.jpg" alt="Niño jugando con Pop It" class="rules__img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__container">
+      <a href="#" class="footer__logo">POP-IT.COM</a>
+      <nav class="footer__nav">
+        <a href="#" class="footer__link">Métodos de pago</a>
+        <a href="#" class="footer__link">Envíos</a>
+        <a href="#" class="footer__link">Mayoristas</a>
+        <a href="#" class="footer__link">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
